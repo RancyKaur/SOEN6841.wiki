@@ -1,12 +1,11 @@
 **Week 1:**      18- 24 January
-
 **Date: **       24 January
 
 ## **Key Concepts Learned:**
 Summarize the main concepts covered in this week's sessions.
 Include any new terms, methodologies, or frameworks introduced.
 
-**## Application in Real Projects:**
+## **Application in Real Projects:**
 Reflect on how the week's learnings could be applied to real-world projects.
 Consider any potential challenges and benefits of implementing these concepts.
 
