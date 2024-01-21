@@ -1,4 +1,4 @@
-# $${\color{aqua}Week 1:}$$
+# $${\color{golden}My Week1 Entry}$$
 
 **Week 1:**    18- 24 January<br/>
 **Date:**      24 January
