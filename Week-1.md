@@ -1,5 +1,5 @@
 **Week 1:**    18- 24 January<br/>
-<span style="color:red;font-weight:bold">Week 1:</span>
+$${\color{red}Red}$$
 **Date:**      24 January
 
 ### **Key Concepts Learned:**
