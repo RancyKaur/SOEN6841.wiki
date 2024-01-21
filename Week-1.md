@@ -1,5 +1,6 @@
+# $${\color{aqua}Week 1:}$$
+
 **Week 1:**    18- 24 January<br/>
-$$$${\color{aqua}Week 1:}$$$$  18- 24 January
 **Date:**      24 January
 
 ### **Key Concepts Learned:**
