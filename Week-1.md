@@ -1,5 +1,5 @@
-**Week 1:**      18- 24 January
-**Date: **   24 January
+**Week 1:**18- 24 January
+**Date: ** 24 January
 
 ## **Key Concepts Learned:**
 Summarize the main concepts covered in this week's sessions.
