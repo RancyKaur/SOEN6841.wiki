@@ -1,4 +1,4 @@
-**Week 1:** &emsp18- 24 January<br/> 
+**Week 1:**
 **Date: ** 24 January
 
 ## **Key Concepts Learned:**
