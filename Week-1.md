@@ -1,4 +1,4 @@
-**Week 1:**      18- 24 January<br/>
+**Week 1:**      18- 24 January
 **Date: **   24 January
 
 ## **Key Concepts Learned:**
