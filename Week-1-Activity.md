@@ -24,6 +24,7 @@ https://large-government-of-canada-it-projects.github.io/#uid=ircc-ppmi
  
 **Outbound Text Campaign for Food Giveaways**
 This project was undertaken by Los Angeles County Department of Public Social Services
+
  
 _**Project Goal: **_ 
 The Los Angeles County Department of Public Social Services (DPSS) sought to address that elevated need for food through additional food distribution. At the same time DPSS recognized the need to effectively and efficiently alert residents about distribution locations and times. Its Outbound Text Campaign for Food Giveaways addressed that need.
