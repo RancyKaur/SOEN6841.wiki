@@ -26,16 +26,16 @@ https://large-government-of-canada-it-projects.github.io/#uid=ircc-ppmi
 This project was undertaken by Los Angeles County Department of Public Social Services
 
  
-_**Project Goal: **_ 
+_**Project Goal:**_ 
 The Los Angeles County Department of Public Social Services (DPSS) sought to address that elevated need for food through additional food distribution. At the same time DPSS recognized the need to effectively and efficiently alert residents about distribution locations and times. Its Outbound Text Campaign for Food Giveaways addressed that need.
 DPSS developed its own business intelligence solution to identify message recipients and used existing text messaging software (Acqueon), pairing it with AT&T’s Global Messaging service to deliver information in English and Spanish about food distribution to LA County residents.
 _**Reference:**_
 https://www.cio.com/article/403501/cio-100-us-9-award-winning-government-it-projects.html
  
-**Enhancing Integrity of Canada's Borders **
+**Enhancing Integrity of Canada's Borders**
 This project was undertaken by Royal Canadian Mounted Police
  
-_**Project Goal: **_ 
+_**Project Goal:**_ 
 This Technical Operations project will enhance border domain situational awareness at all identified target locations through the deployment of proven sensor technologies including all the related infrastructure component
 _**Reference:**_
 https://large-government-of-canada-it-projects.github.io/#uid=rcmp-eicb-tech-ops
