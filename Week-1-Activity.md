@@ -1,5 +1,5 @@
 ## Exercise 1.1 
-_It is said that government spending on IT is increasing as government departments take initiatives to improve customer service or have a wider reach of services. Find out what factors are responsible for the increase of IT spending by government agencies. _
+_It is said that government spending on IT is increasing as government departments take initiatives to improve customer service or have a wider reach of services. Find out what factors are responsible for the increase of IT spending by government agencies._
 _Also list and explain the three biggest IT projects undertaken by the federal government in recent times?_
  
 Factors responsible for increasing IT spending by government agencies/public sector are given as below:
