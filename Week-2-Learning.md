@@ -21,10 +21,15 @@ Additionally, also studied about how effort estimate calculation can be done dif
 
 ### **Application in Real Projects:**
 Since there are multiple effort estimate techniques that were covered in this topic, I research and studied about various business types and industries where each of these can be applied and below summarizes my findings:
+
 •	Estimation by Analogy: This method can be applied in startup environments where historical projects are similar in scope and complexity. For example, a startup developing a new social media analytics tool could use analogy-based estimation by comparing it to their previous project on web analytics, adjusting for new features and expected technological advancements.
+
 •	Function Point Analysis (FPA): It is usually used in large-scale enterprise resource planning (ERP) software development. For instance, SAP might employ FPA to estimate the effort required for customizing its software for a client's unique business processes, considering the number of transactions, data entities, and interface complexities.
+
 •	Wide Band Delphi: Ideal for new technology projects with high uncertainty. A tech company exploring the development of augmented reality (AR) tools for educational purposes could use this technique to gather expert opinions on effort and time estimates, accommodating the innovative and exploratory nature of the project.
+
 •	COCOMO: Applicable in government software projects where detailed, documented estimates are necessary. The development of a national health information system, with its extensive requirements and regulatory compliance needs, could benefit from the algorithmic precision of COCOMO models to ensure budgetary adherence and realistic scheduling.
+
 •	Algorithmic Models: Perfect for fintech applications where scalability and security are paramount. Algorithmic models can help in estimating the effort needed for integrating blockchain technology into existing financial transaction systems, by quantifying the complexity and size of the project.
 
 
