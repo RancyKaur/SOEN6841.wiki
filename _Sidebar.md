@@ -3,6 +3,7 @@
 ## Weekly Learning Journal
 
 * [Week 1 Learning](https://github.com/RancyKaur/SOEN6841/wiki/Week-1)
+* [Week 2 Learning](https://github.com/RancyKaur/SOEN6841/wiki/Week-2-Learning)
 
 ## Weekly Activities
 
