@@ -1,7 +1,7 @@
 ### Exercise 4.2: List all the kind of risks that can occur on a project
 
 
-The list you provided comprehensively covers a wide array of risks that can occur in a project. Each type of risk highlights the importance of thorough planning, effective risk management, and agile responses to unforeseen challenges.
+The list provides comprehensively covers a wide array of risks that can occur in a project. Each type of risk highlights the importance of thorough planning, effective risk management, and agile responses to unforeseen challenges.
 
 * **Budget and Cost Overruns**: Financial stability is crucial; overruns can jeopardize the entire project.
 * **Scope Creep**: Fundamental changes without adjustments can derail a project.
