@@ -9,3 +9,4 @@
 
 * [Week 1 Activity](https://github.com/RancyKaur/SOEN6841/wiki/Week-1-Activity)
 * [Week 2 Activity](https://github.com/RancyKaur/SOEN6841/wiki/Week-2-Activity)
+* [Week 3 Activity](https://github.com/RancyKaur/SOEN6841/wiki/Week-3-Activity)
