@@ -24,3 +24,15 @@ The project's workflow depends heavily on continuous integration, and GitHub Act
 
 The project's documentation is essential to its success; a comprehensive README and Wiki offer setup instructions, guidelines for contributions, and usage instructions. This thorough documentation makes sure that both users and contributors know exactly how to work with
 
+### Peer Interactions:
+I spoke and worked with my project team members multiple times this week to ensure that we had everything in place for the submission of first deliverable and we also brainstorm ideas for the project pitch and went through major points that we wanted to talk about. Apart from that we also discussed our queries specifically around Effort Estimation since we had quite a few questions around various Estimation techniques that were covered.
+
+### Challenges Faced:
+Although configuration management intuitively was easy to understand, the reason being I have been working with quite a few configuration management systems like github, Azure Devops and Jira Software. However, I have always found difficulty in understanding how to ensure that changes are properly integrated without causing disruptions basically how continuous integration can be effectively managed while large number of people are working on the project and probably on same files.
+ 
+### Personal development activities:
+Incidentally may be at the right time while I was studying about configuration management and how branching can effectively help in  maintaining integrity of the main or master branch, I faced a situation where I had to learn about a concept called rebasing branch and this video helped me understanding fundamentals: https://www.coursera.org/lecture/version-control-with-git/sourcetree-rebasing-Miziw 
+I also read quite a few articles on Configuration Management to reinforce my understanding on the areas covered in CM systems. A couple of articles that I read are: https://www.linkedin.com/advice/3/how-does-configuration-management-help and https://www.linkedin.com/pulse/configuration-management-plan-overview-sunil-zarikar-0bozf/?trk=articles_directory 
+
+### Goals for the Next Week:
+This weekend and next week from learning perspective I would do readings on Project Planning and would start with revision for all the topics covered so far, in preparation for the upcoming mid-term exam. I also will be practicing some quiz questions once professor shares the question with us. Whole of next week would be devoted in preparation of the exam. 
