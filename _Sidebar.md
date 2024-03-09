@@ -6,6 +6,7 @@
 * [Week 2 Learning](https://github.com/RancyKaur/SOEN6841/wiki/Week-2-Learning)
 * [Week 3 Learning](https://github.com/RancyKaur/SOEN6841/wiki/Week-3-Learning)
 * [Week 4 Learning](https://github.com/RancyKaur/SOEN6841/wiki/Week-4-Learning)
+* [Week 7 Learning](https://github.com/RancyKaur/SOEN6841/wiki/Week-6-Learning)
 
 ## Weekly Activities
 
